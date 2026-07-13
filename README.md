@@ -61,11 +61,12 @@ The platform allows users to explore home decor products, view product details, 
 # Project Structure
 
 ```text
-DecoCrafto/
+Repository (home-decor-ecommerce)
 │
 ├── photo/
 ├── screenshots/
 │   └── home-page.png
+|   └── products.png
 │
 ├── index.php
 ├── login.php
@@ -89,75 +90,10 @@ DecoCrafto/
 
 Follow these steps to run the project locally.
 
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/afiaislam/home-decor-ecommerce.git
-```
-
-### 2. Move Project to XAMPP
-
-Copy the project folder into the XAMPP `htdocs` directory.
-
-Example:
-
-```text
-C:\xampp\htdocs\DecoCrafto
-```
-
-### 3. Start XAMPP
-
-Start:
-
-- Apache
-- MySQL
-
-from the XAMPP Control Panel.
-
-### 4. Create Database
-
-Open phpMyAdmin and create a database:
-
-```text
-home_decor
-```
-
-### 5. Import Database
-
-Import the SQL file:
-
-```text
-home_decor.sql
-```
-
-### 6. Configure Database Connection
-
-Open `db.php` and update your database credentials:
-
-```php
-<?php
-
-$host = "localhost";
-$db = "home_decor";
-$user = "root";
-$pass = "";
-
-$conn = mysqli_connect($host, $user, $pass, $db);
-
-if (!$conn) {
-    die("Database connection failed: " . mysqli_connect_error());
-}
-
-?>
-```
-
-### 7. Run the Application
-
-Open your browser:
-
-```text
-http://localhost/DecoCrafto/
-```
+1. Clone the repository
+2. Import `home_decor.sql` into MySQL
+3. Update database configuration in `db.php`
+4. Run the project using XAMPP
 
 ---
 
@@ -169,12 +105,6 @@ The project uses MySQL for storing and managing:
 - Product details
 - Cart data
 - Order information
-
-Database file:
-
-```text
-home_decor.sql
-```
 
 ---
 
